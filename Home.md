@@ -3,3 +3,11 @@
 * [[프레젠테이션]]
 * [[읽을 책]]
 * [[갖고 싶은 것]]
+
+<dl>
+  <dt>Definition list</dt>
+  <dd>Is something people use sometimes.</dd>
+
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
